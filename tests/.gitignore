@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+*.exe
+chromedriver*
+geckodriver
+*.log
+.env
+*.db
+*.sqlite
